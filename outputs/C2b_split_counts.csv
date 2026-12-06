@@ -1,0 +1,7 @@
+,train,validation,test
+Angry,1800,200,250
+Frightful,1800,200,250
+Happy,1800,200,250
+Neutral,1800,200,250
+Sad,1800,200,250
+Surprised,1800,200,250

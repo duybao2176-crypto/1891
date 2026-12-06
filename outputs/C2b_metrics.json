@@ -1,0 +1,7 @@
+{
+ "test_accuracy": 0.49133333333333334,
+ "test_macro_f1": 0.4895530831128978,
+ "n_test": 1500,
+ "epochs": 35,
+ "best_epoch": 27
+}

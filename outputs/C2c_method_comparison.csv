@@ -1,0 +1,4 @@
+method,accuracy,macro_F1,wrongly_Neutral
+Own CNN (trained here),0.5869565217391305,0.5580341227400051,2
+Pretrained DeepFace CNN,0.5217391304347826,0.5205026455026455,6
+Reference matching (6 Expressions),0.32608695652173914,0.2818340546921109,1

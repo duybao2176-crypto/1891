@@ -1,0 +1,7 @@
+label,train_before,train_after,test_before,test_after
+Angry,3995,3815,958,885
+Frightful,4097,3864,1024,913
+Happy,7215,7083,1774,1709
+Neutral,4965,4858,1233,1179
+Sad,4830,4704,1247,1192
+Surprised,3171,2653,831,576

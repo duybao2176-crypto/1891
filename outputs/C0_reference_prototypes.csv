@@ -1,0 +1,7 @@
+expression,candidates,read_as_own_label,chosen_cosine_to_class_mean,source_file
+Angry,30,25,0.998,Training_40142266.jpg
+Frightful,30,28,0.998,Training_3738865.jpg
+Happy,30,30,1.0,Training_44123030.jpg
+Neutral,30,30,1.0,Training_10031781.jpg
+Sad,30,27,0.998,Training_55782384.jpg
+Surprised,30,27,0.999,Training_21976886.jpg

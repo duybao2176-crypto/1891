@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+opencv-python
+pillow
+tensorflow
+tf-keras
+deepface
+ipykernel

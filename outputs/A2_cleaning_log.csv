@@ -1,0 +1,8 @@
+column,issue found,action,result
+Parking_capacity,"mixed text (""Two"",""One"",""Three"") and digits",mapped words to integers,3 values recoded
+Year_build,198 dd/mm/1950 strings + 2 Excel serials; dates implausible,"converted both to one serial number; decoded to estimated year (assumption, flagged)",Year_est 1880-2010; order preserved
+All rows,duplicate check,no rows removed,"exact=0, near=0"
+Bathrooms/Driveway/Lounge,missing (2/4/1),median imputation (skew-robust),0 missing after
+Parking_capacity,missing (1),mode imputation (discrete count),0 missing after
+Rating,missing (1),row removed (target variable),rows 200 -> 199
+Land_area,"18 IQR outliers (max 215,245 sq ft)",kept (plausible); added log transform,skew reduced

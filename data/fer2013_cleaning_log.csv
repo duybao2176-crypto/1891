@@ -1,0 +1,5 @@
+reason,test,train
+R2 blank/uniform image,2,12
+R3 duplicate with conflicting labels,41,143
+R4 train-test leakage (test copy),522,0
+R5/R6 duplicate within split,48,1141

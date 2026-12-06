@@ -1,0 +1,5 @@
+Images: FER2013 (Goodfellow et al., 2013), Kaggle mirror msambare/fer2013 (ODbL licence). 'disgust' excluded; fear -> Frightful, surprise -> Surprised.
+Cleaning and splitting: data/clean_fer2013.py (rules R1-R6, seed 248) -> fer2013_scan.csv, fer2013_cleaning_index.csv, fer2013_cleaning_log.csv, fer2013_class_counts.csv.
+Employees: 46 images (8/8/8/8/7/7) sampled from the CLEANED test split; original file names in employee_source_files.csv.
+Expressions: one prototype per expression chosen in notebook cell C0.4 from 30 cleaned train candidates per class (stored in fer2013_subset.npz).
+CNN data (fer2013_subset.npz): 2,000 cleaned train images/class and 250 cleaned test images/class; disjoint from Employees and reference candidates.
